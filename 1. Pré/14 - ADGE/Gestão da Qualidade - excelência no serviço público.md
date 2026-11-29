@@ -42,16 +42,16 @@ Etapas do Processo de Melhoria da Qualidade:
 
 **<span style="color:#83a598">Princípios</span>** da qualidade total:
 
-- **Total satisfação dos clientes**
-- Desenvolvimento de recursos humanos
-- Constância de propósitos
-- **Gerência participativa**
-- Aperfeiçoamento contínuo
-- Garantia da qualidade
-- **Delegação**
-- Não aceitação de erros
-- Gerência de processos
-- Disseminação de informações
+1. **Total Satisfação do Cliente (Cidadão):** O foco principal é atender às necessidades e expectativas do cidadão-usuário, que é a razão de existir do serviço público.
+2. **Gerência Participativa:** Envolve os servidores nas decisões e no planejamento. A ideia é aproveitar a inteligência coletiva para resolver problemas.
+3. **Desenvolvimento dos Recursos Humanos:** Foca na capacitação, educação e valorização do servidor para que ele possa entregar um serviço de excelência.
+4. **Constância de Propósitos:** Exige perseverança e objetivos claros a longo prazo, evitando que mudanças de governo interrompam políticas de qualidade.
+5. **Aperfeiçoamento Contínuo:** Utiliza o ciclo **PDCA** (Planejar, Executar, Verificar e Agir) para melhorar processos constantemente, nunca aceitando o "sempre foi assim".
+6. **Gerência de Processos:** Foca no fluxo de trabalho e na eliminação de barreiras entre departamentos, garantindo que o serviço flua sem gargalos.
+7. **Delegação:** Distribui poder e responsabilidade para que as decisões sejam tomadas o mais próximo possível da execução do serviço.
+8. **Disseminação da Informação:** Garante que todos (internos e externos) tenham acesso aos dados. É o canal que traz transparência e rapidez na reação a demandas.
+9. **Garantia da Qualidade:** Estabelece padrões e métodos para assegurar que o serviço final esteja sempre dentro do esperado.
+10. **Gestão Proativa:** Antecipa-se aos problemas e necessidades do cidadão, agindo de forma preventiva em vez de apenas "apagar incêndios".
 
 ## **FUNDAÇÃO NACIONAL DA QUALIDADE (FNQ) - MODELO DE EXCELÊNCIA E GESTÃO (MEG)**
 
