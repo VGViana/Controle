@@ -68,6 +68,8 @@ Etapas do Processo de Melhoria da Qualidade:
     - Identificar os maiores diferenciais competitivos da organização e fortalecê-los;
     - Princípios do aprendizado e da melhoria contínua da gestão;
     - Modelos Sistêmico de aprendizado e melhoria contínua.
+	
+![[screenshot_2026-11-29_14-38-15.png]]
 - **Benefícios do MEG**:
     - Promove o aprendizado organizacional.
     - Possibilita a avaliação e a melhoria da gestão de forma abrangente.
