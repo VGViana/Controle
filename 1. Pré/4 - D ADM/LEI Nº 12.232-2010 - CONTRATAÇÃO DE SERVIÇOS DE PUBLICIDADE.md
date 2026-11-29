@@ -47,6 +47,8 @@
 >- III - **ideia criativa**, sob a forma de **<span style="color:#fe8019">exemplos</span>** de peças publicitárias, que corresponderão à resposta criativa do proponente aos desafios e metas por ele explicitados na estratégia de comunicação publicitária;  
 >- IV - **estratégia de mídia e não mídia**, em que o proponente explicitará e justificará a estratégia e as táticas recomendadas, em consonância com a estratégia de comunicação publicitária por ela sugerida e em função da verba disponível indicada no instrumento convocatório, apresentada sob a forma de textos, tabelas, gráficos, planilhas e por quadro resumo que identificará as peças a serem veiculadas ou distribuídas e suas respectivas quantidades, inserções e custos nominais de produção e de veiculação.  
 >
+>![[screenshot_2026-11-29_11-20-11.png]]
+>
 >Art. 8o  O conjunto de informações a que se refere o inciso III do art. 6o desta Lei será composto de quesitos destinados a avaliar a capacidade de atendimento do proponente e o nível dos trabalhos por ele realizados para seus clientes.  
 >
 >Art. 9o  **As propostas de preços serão apresentadas em 1 (um) invólucro e as propostas técnicas em 3 (três) invólucros distintos**, destinados um para a via não identificada do plano de comunicação publicitária, um para a via identificada do plano de comunicação publicitária e outro para as demais informações integrantes da proposta técnica.  
