@@ -4,7 +4,7 @@
 
 - Integração dos esforços dos diversos grupos no desenvolvimento da qualidade;
 - Foco na satisfação do cliente.
-- **Melhor contínua (Kaizen)**
+- **Melhoria contínua (Kaizen)**
 	- Melhoria incremental/ gradual, pequenas e constantes;
 	- Envolvimento ativo e comprometido de todos os membros;
 	- Princípios (10)
