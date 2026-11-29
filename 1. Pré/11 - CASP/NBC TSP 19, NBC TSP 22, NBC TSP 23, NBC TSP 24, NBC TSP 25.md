@@ -10,7 +10,11 @@
 		- (c) indivíduos que **<span style="color:#fb4934">possuem, direta ou indiretamente, participação na entidade</span>** que reporta que os permita ter influência significativa sobre ela, e membros próximos da família de cada indivíduo; 
 		- (d) **<span style="color:#fb4934">pessoas-chave</span>** da administração e membros próximos da família do pessoal-chave da administração; e  
 		- e) entidades nas quais uma **<span style="color:#fb4934">participação substancial é mantida</span>**, direta ou indiretamente, por qualquer pessoa descrita nas alíneas (c) ou (d), ou sobre as quais essa pessoa é capaz de exercer influência significativa. 
-
+- **não são partes relacionadas:** 
+	- (i) entidades que proporcionam financiamento no exercício de seus negócios; e 
+	- **(ii) sindicatos;**
+	- **(iii) entidade cujo relacionamento é apenas de agente (intermediário)** 
+- **Pela norma já eliminados diretamente qualquer alternativa que possui as palavras: agente ,sindicato e financiamento.**
 - **Transação com partes relacionadas** é a transferência de recursos ou obrigações entre partes relacionadas, **<span style="color:#b8bb26">independentemente de ser cobrado um preço</span>** em contrapartida. Transações com partes relacionadas **<span style="color:#b8bb26">excluem transações com qualquer outra entidade</span>** que seja parte relacionada somente por causa de sua dependência econômica em relação à entidade que reporta ou em relação ao governo da qual faz parte.
 
 - **Membros próximos da família de indivíduo:** São aqueles parentes **<span style="color:#d3869b">próximos ou imediatos</span>** da família do indivíduo dos quais se espera que o influenciem nas suas transações com a entidade ou por ele sejam influenciados.
