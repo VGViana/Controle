@@ -55,9 +55,19 @@
 >- § 1o  O invólucro destinado à apresentação da via não identificada do plano de comunicação publicitária será padronizado e fornecido previamente pelo órgão ou entidade responsável pela licitação, sem nenhum tipo de identificação.  
 >- § 2o  A via identificada do plano de comunicação publicitária terá o mesmo teor da via não identificada, sem os exemplos de peças referentes à ideia criativa.  
 >
+> ![[screenshot_2026-11-29_11-23-18.png]]
+>![[screenshot_2026-11-29_11-23-53.png]]
+>
 >Art. 10.  **As licitações previstas nesta Lei serão processadas e julgadas por comissão permanente ou especial**, com **<span style="color:#fb4934">exceção</span>** da **<span style="color:#fb4934">análise e julgamento das propostas técnicas.</span>**  
 >- § 1o  As propostas **técnicas** serão analisadas e julgadas por **subcomissão técnica**, constituída por, **<span style="color:#83a598">pelo menos, 3 (três) membros que sejam formados em comunicação, publicidade ou marketing ou que atuem em uma dessas áreas, sendo que, pelo menos, 1/3 (um terço) deles não poderão manter nenhum vínculo funcional ou contratual, direto ou indireto, com o órgão ou a entidade responsável pela licitação.</span>** 
 >- § 2o  A escolha dos membros da subcomissão técnica dar-se-á por **sorteio**, em sessão **pública**, entre os nomes de uma relação que terá, no mínimo, o triplo do número de integrantes da subcomissão, previamente cadastrados, e será composta por, pelo menos, 1/3 (um terço) de profissionais que não mantenham nenhum vínculo funcional ou contratual, direto ou indireto, com o órgão ou entidade responsável pela licitação.  
+>
+>![[screenshot_2026-11-29_11-24-15.png]]
+>
+>![[screenshot_2026-11-29_11-24-42.png]]
+>
+> Art. 11. ![[screenshot_2026-11-29_11-24-56.png]]
+>![[screenshot_2026-11-29_11-25-29.png]]
 >
 > Art. 12.  O **<span style="color:#fb4934">descumprimento, por parte de agente do órgão ou entidade responsável</span>** pela licitação, dos dispositivos desta Lei destinados a garantir o julgamento do plano de comunicação publicitária sem o conhecimento de sua autoria, até a abertura dos invólucros de que trata a alínea _a_ do inciso VII do § 4o do art. 11 desta Lei, implicará a **<span style="color:#fb4934">anulação</span>** do certame, sem prejuízo da apuração de eventual responsabilidade administrativa, civil ou criminal dos envolvidos na irregularidade.
 
