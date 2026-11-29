@@ -22,6 +22,9 @@
 # **DOS PROCEDIMENTOS LICITATÓRIOS** 
 
 > Art. 5o  As licitações previstas nesta Lei serão processadas pelos órgãos e entidades responsáveis pela contratação, respeitadas as modalidades definidas no [art. 22 da Lei no 8.666, de 21 de junho de 1993](https://www.planalto.gov.br/ccivil_03/LEIS/L8666cons.htm#art22), adotando-se como **==obrigatórios os tipos “melhor técnica” ou “técnica e preço”.==**  
+>
+>![[screenshot_2026-11-29_11-14-49.png]]
+>
 > Art. 6o  A elaboração do instrumento convocatório das licitações previstas nesta Lei obedecerá às exigências do [art. 40 da Lei no 8.666, de 21 de junho de 1993](https://www.planalto.gov.br/ccivil_03/LEIS/L8666cons.htm#art40), com exceção das previstas nos incisos I e II do seu § 2o, e às seguintes:  
 > - I - os **<span style="color:#fe8019">documentos de habilitação serão apresentados apenas pelos licitantes classificados no julgamento final</span>** das propostas, nos termos do inciso XI do art. 11 desta Lei;  
 > - II - as informações **suficientes** para que os interessados elaborem propostas serão estabelecidas em um **briefing**, de forma precisa, clara e objetiva;  
