@@ -107,4 +107,6 @@
 >- I - **relações com a imprensa:** ação que reúne estratégias organizacionais para promover e reforçar a comunicação dos órgãos e das entidades contratantes com seus públicos de interesse, por meio da interação com profissionais da imprensa; e        [(Incluído pela Lei nº 14.356, de 2022)](https://www.planalto.gov.br/ccivil_03/_Ato2019-2022/2022/Lei/L14356.htm#art2) 
 >- II - **relações públicas:** esforço de comunicação planejado, coeso e contínuo que tem por objetivo estabelecer adequada percepção da atuação e dos objetivos institucionais, a partir do estímulo à compreensão mútua e da manutenção de padrões de relacionamento e fluxos de informação entre os órgãos e as entidades contratantes e seus públicos de interesse, no Brasil e no exterior.       [(Incluído pela Lei nº 14.356, de 2022)](https://www.planalto.gov.br/ccivil_03/_Ato2019-2022/2022/Lei/L14356.htm#art2) 
 >
+> ![[screenshot_2026-11-29_11-36-05.png]]
+> 
 > **Art. 21.**  Serão discriminadas em **categorias de programação específicas** no projeto e na lei orçamentária anual as dotações orçamentárias destinadas às despesas com publicidade institucional e com publicidade de utilidade pública, inclusive quando for produzida ou veiculada por órgão ou entidade integrante da administração pública.
