@@ -25,7 +25,8 @@
 
 ![[screenshot_2026-12-01_10-52-10.png]]
 
-
+![[screenshot_2026-12-01_11-05-24.png]]
+![[screenshot_2026-12-01_11-05-34.png]]
 # **DAS MEDIDAS CAUTELARES (Art. 116 a 119)**
 
 - Art. 116. **<span style="color:#b8bb26">No início ou no curso de qualquer apuração</span>**, o Tribunal, de **<span style="color:#d3869b">ofício</span>**, por **<span style="color:#fe8019">sugestão de unidade técnica</span>** ou de **<span style="color: #d79921">equipe de fiscalização</span>** ou a requerimento do **<span style="color:#83a598">Ministério Público Especial</span>**, **<span style="color:#83a598">poderá determinar, cautelarmente</span>**, o **<span style="color:#fb4934">afastamento temporário do responsável</span>**, se existirem indícios suficientes de que, prosseguindo no exercício de suas funções, possa retardar ou dificultar a realização de procedimento de fiscalização, causar novo dano ao erário ou inviabilizar o seu ressarcimento.
