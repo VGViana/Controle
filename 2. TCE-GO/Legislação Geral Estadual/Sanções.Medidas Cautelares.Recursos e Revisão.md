@@ -42,3 +42,8 @@
     - § 1o Nas hipóteses de que trata este artigo, as devidas comunicações do Tribunal e, quando for o caso, a resposta do responsável ou interessado poderão ser encaminhadas por telegrama, fac-símile ou outro meio eletrônico, sempre com confirmação de recebimento, com posterior remessa do original, no prazo de **==até 5 (cinco) dias==**, iniciando-se a contagem do prazo a partir da mencionada confirmação do recebimento.
         
     - § 2o A medida cautelar de que trata este artigo pode ser revista de ofício por quem a tiver adotado ou pelo Tribunal.
+
+![[screenshot_2026-12-01_11-13-23 1.png]]
+
+![[screenshot_2026-12-01_11-14-27.png]]
+
