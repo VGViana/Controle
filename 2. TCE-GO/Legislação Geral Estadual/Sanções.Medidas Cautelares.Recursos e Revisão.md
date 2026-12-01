@@ -32,7 +32,7 @@
 - Art. 116. **<span style="color:#b8bb26">No início ou no curso de qualquer apuração</span>**, o Tribunal, de **<span style="color:#d3869b">ofício</span>**, por **<span style="color:#fe8019">sugestão de unidade técnica</span>** ou de **<span style="color: #d79921">equipe de fiscalização</span>** ou a requerimento do **<span style="color:#83a598">Ministério Público Especial</span>**, **<span style="color:#83a598">poderá determinar, cautelarmente</span>**, o **<span style="color:#fb4934">afastamento temporário do responsável</span>**, se existirem indícios suficientes de que, prosseguindo no exercício de suas funções, possa retardar ou dificultar a realização de procedimento de fiscalização, causar novo dano ao erário ou inviabilizar o seu ressarcimento.
     
     - Parágrafo único. Será **<span style="color: #d79921">solidariamente</span>** responsável a autoridade superior competente que, devidamente comunicada pelo Tribunal, não tomar as providências de sua competência.
-- Art. 117. Nas mesmas circunstâncias do art. 116, poderá o Tribunal, sem prejuízo das medidas previstas nos arts. 114 e 118, todos desta Lei, decretar, **==por prazo não superior a 1 (um) ano==**, a **<span style="color:#fb4934">indisponibilidade de bens do responsável</span>**, tantos quantos considerados bastantes para garantir o ressarcimento do dano em apuração.
+- Art. 117. Nas mesmas circunstâncias do art. 116, poderá o Tribunal, sem prejuízo das medidas previstas nos arts. 114 e 118, todos desta Lei, decretar, **==por prazo não superior a 1 (um) ano==**, a **<span style="color:#fb4934">indisponibilidade de bens do responsável</span>**, tantos quantos considerados bastantes para garantir o ressarcimento do dano em apuração.![[screenshot_2026-12-01_11-16-15 1.png]]
     
 - Art. 118. O Tribunal poderá solicitar à Procuradoria-Geral do Estado, à Procuradoria-Geral de Justiça ou, conforme o caso, aos dirigentes dos órgãos e das entidades que lhe sejam jurisdicionados, as medidas necessárias ao **<span style="color:#fb4934">arresto dos bens</span>** dos responsáveis julgados em débito, devendo o Tribunal ser ouvido quanto à liberação dos bens arrestados e sua restituição.
     
@@ -46,4 +46,7 @@
 ![[screenshot_2026-12-01_11-13-23 1.png]]
 
 ![[screenshot_2026-12-01_11-14-27.png]]
+
+![[screenshot_2026-12-01_11-15-30.png]]
+![[screenshot_2026-12-01_11-15-52.png]]
 
