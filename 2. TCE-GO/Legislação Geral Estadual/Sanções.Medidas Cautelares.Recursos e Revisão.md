@@ -103,6 +103,9 @@
 - Art. 127. Cabem **embargos de declaração** quando houver **obscuridade, omissão ou contradição** em acórdão do Tribunal de Contas **(famoso OBOMCON).**
     - § 1º Os embargos de declaração serão opostos por escrito pela **parte ou pela Procuradoria-Geral de Contas**, em petição dirigida ao Relator, **dentro do prazo de 5 (cinco) dias**, contados na forma prevista no art. 55 desta Lei. **(Muitos outros tribunais colocam o prazo de 10 dias. Tome cuidado, no TCE-GO é de 5 cinco dias. Também foi alvo de questão discursiva do TCE-GO).**
     - § 2o Os embargos de declaração **suspendem os prazos para cumprimento do acórdão embargado e para interposição dos demais recursos** previstos nesta Lei, aplicando-se, entretanto, o disposto no § 1o do art. 125 desta Lei.
+
+![[screenshot_2026-12-05_15-58-06.png]]
+
 - Art. 128. De **despacho decisório do Presidente** do Tribunal de Contas, de **Presidente de Câmara ou do Relator**, **desfavorável à parte**, **e de medida cautelar adotada com fundamento no art. 119** **cabe agravo, no prazo de 10 (dez) dias**, contados na forma do art. 55, ambos desta Lei, e nos termos previstos no Regimento Interno.
     
     - Parágrafo único. **A critério** do Presidente do Tribunal, do Presidente de Câmara ou do Relator, conforme o caso, **poderá ser conferido efeito suspensivo** ao agravo**(decisão descricionário)**.
