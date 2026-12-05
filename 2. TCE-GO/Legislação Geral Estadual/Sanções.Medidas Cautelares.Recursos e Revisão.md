@@ -121,6 +121,7 @@
 
 Bizu: Rodrigo **Revisa** e **Reco**rda o **Pedido** **Em** **Ag**osto.
 
+![[screenshot_2026-12-05_15-45-56.png]]
 # **Regimento Interno do Tribunal de Contas do Estado de Goiás (RITCE-GO)**
 
 **⚠️ Serão feitos destaques de leitura, sem prejuízo da leitura inteira do regimento.**
