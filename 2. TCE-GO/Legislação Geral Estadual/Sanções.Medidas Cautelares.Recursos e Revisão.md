@@ -91,10 +91,15 @@
         
     - § 2o **Não se conhecerá de recurso de reconsideração quando intempestivo**, **salvo em razão de superveniência de fatos novos e dentro do período de** **1 (um) ano**, contado do término do prazo indicado no caput deste artigo, caso em que não terá efeito suspensivo.
         
-- Art. 126. Cabe **pedido de reexame** de **decisão de mérito** proferida em **p****rocesso concernente a ato sujeito a registro e a fiscalização de atos e contratos**.
+- Art. 126. Cabe **pedido de reexame** de **decisão de mérito** proferida em **processo concernente a ato sujeito a registro e a fiscalização de atos e contratos**.
     
-    - Parágrafo único. Ao pedido de reexame **aplicam-se as disposições do caput do art. 125 e seus parágrafos,** desta Lei.j
-        
+    - Parágrafo único. Ao pedido de reexame **aplicam-se as disposições do caput do art. 125 e seus parágrafos,** desta Lei.
+
+![[screenshot_2026-12-05_15-55-23.png]]
+
+![[screenshot_2026-12-05_15-56-15.png]]
+
+
 - Art. 127. Cabem **embargos de declaração** quando houver **obscuridade, omissão ou contradição** em acórdão do Tribunal de Contas **(famoso OBOMCON).**
     - § 1º Os embargos de declaração serão opostos por escrito pela **parte ou pela Procuradoria-Geral de Contas**, em petição dirigida ao Relator, **dentro do prazo de 5 (cinco) dias**, contados na forma prevista no art. 55 desta Lei. **(Muitos outros tribunais colocam o prazo de 10 dias. Tome cuidado, no TCE-GO é de 5 cinco dias. Também foi alvo de questão discursiva do TCE-GO).**
     - § 2o Os embargos de declaração **suspendem os prazos para cumprimento do acórdão embargado e para interposição dos demais recursos** previstos nesta Lei, aplicando-se, entretanto, o disposto no § 1o do art. 125 desta Lei.
