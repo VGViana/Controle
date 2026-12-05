@@ -53,8 +53,78 @@
         
     - § 2o A medida cautelar de que trata este artigo pode ser revista de ofício por quem a tiver adotado ou pelo Tribunal.
 
-
-
-
-
 ![[screenshot_2026-12-01_11-21-14.png]]
+
+# **DOS RECURSOS E DA REVISÃO (Art. 120 a 129)**
+
+- Art. 120. Cabem os seguintes **recursos** nos processos em tramitação no Tribunal de Contas do Estado de Goiás: _**(Importantíssimo! Despeeeeenca. Percebam que dão um tratamento diferente para a revisão. Diferentemente dos outros TCs, aqui ela não é considerada como recurso propriamente dito)**_
+    
+    - I – **recurso de reconsideração**;
+        
+    - II – **pedido de reexame**;
+        
+    - III – **embargos de declaração**;
+        
+    - IV – **agravo**.
+        
+- Art. 121. **Não cabe recurso** de decisão que: _**(Importantíssimo, viu? Inclusive, foi alvo da questão discursiva do cargo de Controle Externo - geral)**_
+    
+    - I – **converter processo** em tomada de contas especial, ou determinar a sua instauração;
+        
+    - II – **determinar a realização de citação, diligência, inspeção ou auditoria**;
+        
+    - III – o Tribunal **rejeitar as alegações de defesa**.
+        
+    - Parágrafo único. Se a parte interpuser recurso, a documentação encaminhada será aproveitada como defesa, sempre que possível, sem prejuízo da realização da citação, quando for obrigatória.
+        
+- Art. 122. **É obrigatória**, **exceto nos embargos de declaração, no agravo e no pedido de reexame em processo de fiscalização de ato ou contrato**, **a audiência da Procuradoria-Geral de Contas em todos os recursos**.
+    
+    - § 1o O Relator **poderá deixar** de encaminhar os autos à Procuradoria-Geral de Contas, solicitando sua manifestação oral na sessão de julgamento ou apreciação, nos casos previstos no Regimento Interno.
+        
+    - § 2o **A manifestação oral da Procuradoria-Geral de Contas**, na hipótese tratada no § 1o, **deverá ser reduzida a termo, assinada por seu representante e, após o encerramento da sessão, juntada aos autos** no prazo estabelecido no Regimento Interno.
+        
+- Art. 123. Havendo mais de um responsável pelo mesmo fato, **o recurso apresentado por um deles aproveitará a todos, mesmo àquele que houver sido julgado à revelia**, **no que concerne às circunstâncias objetivas**, **não aproveitando no tocante aos fundamentos de natureza exclusivamente pessoal**.
+    
+- Art. 125. De **decisão definitiva em processo de prestação ou tomada de contas, mesmo especial**, cabe **recurso de reconsideração**, com **efeito suspensivo**, para apreciação do **colegiado que houver proferido a decisão recorrida**, podendo ser formulado **uma só vez** e por **escrito,** pela **parte ou pela Procuradoria-Geral de Contas**, dentro do prazo de **15 (quinze) dias**, contados na forma prevista no art. 55 desta Lei.
+    
+    - § 1o Se o recurso versar sobre item específico do acórdão, os **demais itens não recorridos não sofrem o efeito suspensivo**, **caso em que deverá ser constituído processo apartado para prosseguimento** da execução das decisões.
+        
+    - § 2o **Não se conhecerá de recurso de reconsideração quando intempestivo**, **salvo em razão de superveniência de fatos novos e dentro do período de** **1 (um) ano**, contado do término do prazo indicado no caput deste artigo, caso em que não terá efeito suspensivo.
+        
+- Art. 126. Cabe **pedido de reexame** de **decisão de mérito** proferida em **p****rocesso concernente a ato sujeito a registro e a fiscalização de atos e contratos**.
+    
+    - Parágrafo único. Ao pedido de reexame **aplicam-se as disposições do caput do art. 125 e seus parágrafos,** desta Lei.j
+        
+- Art. 127. Cabem **embargos de declaração** quando houver **obscuridade, omissão ou contradição** em acórdão do Tribunal de Contas **(famoso OBOMCON).**
+    - § 1º Os embargos de declaração serão opostos por escrito pela **parte ou pela Procuradoria-Geral de Contas**, em petição dirigida ao Relator, **dentro do prazo de 5 (cinco) dias**, contados na forma prevista no art. 55 desta Lei. **(Muitos outros tribunais colocam o prazo de 10 dias. Tome cuidado, no TCE-GO é de 5 cinco dias. Também foi alvo de questão discursiva do TCE-GO).**
+    - § 2o Os embargos de declaração **suspendem os prazos para cumprimento do acórdão embargado e para interposição dos demais recursos** previstos nesta Lei, aplicando-se, entretanto, o disposto no § 1o do art. 125 desta Lei.
+- Art. 128. De **despacho decisório do Presidente** do Tribunal de Contas, de **Presidente de Câmara ou do Relator**, **desfavorável à parte**, **e de medida cautelar adotada com fundamento no art. 119** **cabe agravo, no prazo de 10 (dez) dias**, contados na forma do art. 55, ambos desta Lei, e nos termos previstos no Regimento Interno.
+    
+    - Parágrafo único. **A critério** do Presidente do Tribunal, do Presidente de Câmara ou do Relator, conforme o caso, **poderá ser conferido efeito suspensivo** ao agravo**(decisão descricionário)**.
+        
+- Art. 129. De **decisão definitiva em processo de prestação ou tomada de contas, mesmo especial**, cabe pedido de **revisão** ao **Plenário**, de natureza jurídica similar à da ação rescisória, **sem efeito suspensivo**, apresentado **uma só vez** e **por escrito** pela **parte, seus sucessores, ou pela Procuradoria-Geral de Contas**, **dentro do prazo de 5 (cinco) anos**, contados na forma prevista no inciso IV do art. 55 desta Lei, e fundar-se-á:(basta lembrara da Entidade Superior de Fiscalização - EFS: erro, falsidade e superveniência)
+    - I – em **erro de cálculo** nas contas;
+    - II – em **falsidade ou insuficiência de documentos** em que se tenha fundamentado o acórdão recorrido;
+    - III – na **superveniência** de documentos novos com eficácia sobre a prova produzida.
+    - § 1o O acórdão que der provimento ao pedido de revisão **ensejará a correção de todo e qualque**r erro ou engano apurado.
+    - § 2o Em face de indícios de elementos eventualmente não examinados pelo Tribunal, a Procuradoria-Geral de Contas poderá apresentar pedido de revisão, compreendendo os pedidos de reabertura das contas e de mérito.
+    - § 3o A instrução da revisão abrange o reexame de todos os elementos constantes dos autos.
+    - § 4o Aplicam-se à revisão, no que couber, as disposições gerais relativas aos recursos.
+
+**Assim, os recursos conforme a LOTCE-GO são assim resumidos (IMPORTANTE DEMAIS):**
+
+- Recurso de **recon**sideração (art. 125);
+- **Pe**dido de Reexame (art. 126);
+- **Em**bargos de Declaração (art. 127);
+- **Ag**ravo (art. 128).
+- **Revis**ão*** (a LOTCE-GO não trata a revisão como revisão especificamente, art. 129)
+
+Bizu: Rodrigo **Revisa** e **Reco**rda o **Pedido** **Em** **Ag**osto.
+
+# **Regimento Interno do Tribunal de Contas do Estado de Goiás (RITCE-GO)**
+
+**⚠️ Serão feitos destaques de leitura, sem prejuízo da leitura inteira do regimento.**
+
+## **DOS RECURSOS E DA REVISÃO (Art. 328-347)**
+
+- **(IMPORTANTE DEMAIS) Leitura integral**
