@@ -118,6 +118,7 @@
     - § 2o Em face de indícios de elementos eventualmente não examinados pelo Tribunal, a Procuradoria-Geral de Contas poderá apresentar pedido de revisão, compreendendo os pedidos de reabertura das contas e de mérito.
     - § 3o A instrução da revisão abrange o reexame de todos os elementos constantes dos autos.
     - § 4o Aplicam-se à revisão, no que couber, as disposições gerais relativas aos recursos.
+![[screenshot_2026-12-05_16-08-19.png]]
 
 **Assim, os recursos conforme a LOTCE-GO são assim resumidos (IMPORTANTE DEMAIS):**
 
@@ -125,7 +126,7 @@
 - **Pe**dido de Reexame (art. 126);
 - **Em**bargos de Declaração (art. 127);
 - **Ag**ravo (art. 128).
-- **Revis**ão*** (a LOTCE-GO não trata a revisão como revisão especificamente, art. 129)
+- **Revisã**o (a LOTCE-GO não trata a revisão como revisão especificamente, art. 129)
 
 Bizu: Rodrigo **Revisa** e **Reco**rda o **Pedido** **Em** **Ag**osto.
 
