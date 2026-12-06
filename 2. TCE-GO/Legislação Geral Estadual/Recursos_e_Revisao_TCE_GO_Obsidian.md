@@ -255,6 +255,3 @@ O Regimento detalha as hipóteses de irrecorribilidade:
 > **EMBARGOS = OBOMCON**  
 > **AGRAVO = DECISÃO DESFAVORÁVEL DO PRESIDENTE / RELATOR**  
 > **REVISÃO = EFS + 5 ANOS + SEM EFEITO SUSPENSIVO**
-
-> [!warning] Conferência normativa
-> Este material foi organizado a partir do conteúdo estudado nesta conversa. Antes da prova, confira a redação consolidada e vigente da LOTCE-GO e do RITCE-GO, especialmente os dispositivos regimentais e suas alterações.
