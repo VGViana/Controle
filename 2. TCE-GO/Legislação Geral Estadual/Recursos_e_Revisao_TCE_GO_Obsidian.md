@@ -39,13 +39,13 @@ flowchart TD
 
 ## 2. QUADRO-MESTRE: CABIMENTO, PRAZO E EFEITOS
 
-| Instrumento | Quando cabe? | Prazo | Efeito / observação |
-|---|---|---:|---|
-| **Reconsideração** | Decisão definitiva em processo de prestação ou tomada de contas, inclusive especial | **15 dias** | **Suspensivo** |
-| **Pedido de reexame** | Decisão de mérito em processo relativo a ato sujeito a registro e à fiscalização de atos e contratos | **15 dias** | Aplicam-se, no que couber, as regras da reconsideração |
-| **Embargos de declaração** | Obscuridade, omissão ou contradição em acórdão | **5 dias** | Suspendem os prazos para cumprimento do acórdão e para interposição dos demais recursos |
-| **Agravo** | Despacho decisório desfavorável do Presidente, Presidente de Câmara ou Relator; e medida cautelar do art. 119 | **10 dias** | Efeito suspensivo **pode** ser concedido, a critério da autoridade competente |
-| **Pedido de revisão** | Decisão definitiva em prestação ou tomada de contas, nas hipóteses legais | **5 anos** | **Sem efeito suspensivo**; não é recurso propriamente dito |
+| Instrumento                | Quando cabe?                                                                                                  |       Prazo | Efeito / observação                                                                     | Órgão Julgador                  |
+| -------------------------- | ------------------------------------------------------------------------------------------------------------- | ----------: | --------------------------------------------------------------------------------------- | ------------------------------- |
+| **Reconsideração**         | Decisão definitiva em processo de prestação ou tomada de contas, inclusive especial                           | **15 dias** | **Suspensivo**                                                                          | Câmara/Plenário (origem)        |
+| **Pedido de reexame**      | Decisão de mérito em processo relativo a ato sujeito a registro e à fiscalização de atos e contratos          | **15 dias** | Aplicam-se, no que couber, as regras da reconsideração                                  | Plenário (em casos específicos) |
+| **Embargos de declaração** | Obscuridade, omissão ou contradição em acórdão                                                                |  **5 dias** | Suspendem os prazos para cumprimento do acórdão e para interposição dos demais recursos | Mesmo colegiado                 |
+| **Agravo**                 | Despacho decisório desfavorável do Presidente, Presidente de Câmara ou Relator; e medida cautelar do art. 119 | **10 dias** | Efeito suspensivo **pode** ser concedido, a critério da autoridade competente           | Órgão competente                |
+| **Pedido de revisão**      | Decisão definitiva em prestação ou tomada de contas, nas hipóteses legais                                     |  **5 anos** | **Sem efeito suspensivo**; não é recurso propriamente dito                              | **Plenário**                    |
 
 > [!warning] Pegadinhas de prazo
 > - Embargos no TCE-GO: **5 dias**, não 10.
