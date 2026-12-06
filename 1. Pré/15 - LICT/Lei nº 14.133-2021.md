@@ -1588,6 +1588,7 @@ Com isso, podemos colocar um novo bizu: **==GARANTIA do <span style="color:#83
 
 ![[screenshot_2026-11-03_10-40-03.png]]
 
+- A paralisação ou suspensão prorroga automaticamente o cronograma pelo período correspondente, mediante simples apostila.
 ## **12.2 Inexecução sem Culpa e a Teoria da Imprevisão**
 
 - A parte não cumpre com as suas obrigações em virtude de **fatos supervenientes** à celebração do contrato, que impedem ou dificultam a execução do contrato.
