@@ -1589,6 +1589,14 @@ Com isso, podemos colocar um novo bizu: **==GARANTIA do <span style="color:#83
 ![[screenshot_2026-11-03_10-40-03.png]]
 
 - A paralisação ou suspensão prorroga automaticamente o cronograma pelo período correspondente, mediante simples apostila.
+
+## 
+
+>art. 128 da Lei nº 14.133/2021: Art. 128. Nas contratações de obras e serviços de engenharia, a diferença percentual entre o valor global do contrato e o preço global de referência não poderá ser reduzida em favor do contratado em decorrência de aditamentos que modifiquem a planilha orçamentária.
+
+Ou seja, o aditamento não pode ser utilizado para reduzir, em benefício do contratado, o desconto originalmente obtido pela Administração.
+
+Isso é uma proteção contra o chamado**"jogo de planilha"**, uma prática antiga e mal-intencionada em obras públicas, onde a empresa ganha barato e depois "recupera" o valor via aditivos manipulados.
 ## **12.2 Inexecução sem Culpa e a Teoria da Imprevisão**
 
 - A parte não cumpre com as suas obrigações em virtude de **fatos supervenientes** à celebração do contrato, que impedem ou dificultam a execução do contrato.
