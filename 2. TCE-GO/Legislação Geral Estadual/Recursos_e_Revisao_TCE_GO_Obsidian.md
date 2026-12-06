@@ -11,12 +11,6 @@ aliases:
 # DIREITO / CONTROLE EXTERNO
 # RECURSOS E PEDIDO DE REVISÃO — TCE-GO
 
-> [!info] Base normativa
-> **LOTCE-GO:** arts. 120 a 129  
-> **RITCE-GO:** arts. 328 a 347  
-> **Foco:** cabimento, prazo, legitimidade, efeitos e decisões irrecorríveis.
-
----
 
 ## 1. CLASSIFICAÇÃO — LOTCE-GO, ART. 120
 
