@@ -1590,7 +1590,7 @@ Com isso, podemos colocar um novo bizu: **==GARANTIA do <span style="color:#83
 
 - A paralisação ou suspensão prorroga automaticamente o cronograma pelo período correspondente, mediante simples apostila.
 
-## 
+### 12.1.4. Vedação à diferença em decorrência de aditamentos
 
 >art. 128 da Lei nº 14.133/2021: Art. 128. Nas contratações de obras e serviços de engenharia, a diferença percentual entre o valor global do contrato e o preço global de referência não poderá ser reduzida em favor do contratado em decorrência de aditamentos que modifiquem a planilha orçamentária.
 
