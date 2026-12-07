@@ -160,3 +160,4 @@ A entidade deve reconhecer a despesa de plano de benefício social no **<span st
 ## **3.4. MENSURAÇÃO**
 
 A entidade deve mensurar o passivo de plano de benefício social **pela <span style="color:#b8bb26">melhor estimativa dos custos</span> (ou seja, os pagamentos relativos ao benefício social) que a entidade incorrerá quando do cumprimento das obrigações presentes representadas pelo passivo.**
+
