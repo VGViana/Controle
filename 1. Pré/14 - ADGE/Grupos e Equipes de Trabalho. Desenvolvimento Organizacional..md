@@ -54,6 +54,9 @@
         - Em grupos permanentes é a última fase
     5. **Interrupção** (Desintegração / Encerramento / Dissolução / Adiamento): conclusão das atividades
 
+![[screenshot_2026-12-08_16-14-52.png]]
+
+![[Grupos e Equipes de Trabalho. Desenvolvimento Organizacional.png]]
 ### **3 - Estrutura dos Grupos:**
 
 - Liderança formal
