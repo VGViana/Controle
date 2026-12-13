@@ -619,6 +619,16 @@ As **<span style="color:#d3869b">operações</span>** de crédito por ARO são c
 
 O **<span style="color:#d3869b">pagamento</span>** das operações de crédito por ARO é considerado **<span style="color:#d3869b">despesa extraorçamentária</span>**
 
+|**Critério**|**Regras e Condições**|
+|---|---|
+|**Finalidade**|Atender **insuficiência de caixa** durante o exercício financeiro.|
+|**Data de Início**|Somente a partir do **10º dia** do início do exercício (10 de janeiro).|
+|**Data Limite para Quitação**|Deve ser liquidada (principal + juros) até o dia **10 de dezembro** de cada ano.|
+|**Encargos Permitidos**|**Apenas taxa de juros** (prefixada ou indexada à taxa básica financeira). Proibidos outros encargos.|
+|**Vedação por Reincidência**|**Proibida se houver ARO anterior ainda não resgatada integralmente.**|
+|**Vedação Eleitoral**|Proibida no **último ano de mandato** do Chefe do Executivo.|
+|**Contratação (Est./Mun.)**|Mediante processo competitivo eletrônico promovido pelo **Banco Central**.|
+|**Regra de Ouro (§ 1º)**|**Não é computada** para o limite do Art. 167, III da CF, desde que paga no prazo (até 10/12).|
 # **9. BANCO CENTRAL**
 
 Nas suas relações com ente da Federação, o Banco Central do Brasil está sujeito às seguintes vedações:
