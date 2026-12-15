@@ -60,6 +60,8 @@ Segundo Chiavenato (2020), **o planejamento de pessoal é o processo de decisão
 
 - São talentos cuja perda representa um enorme risco, pois elas terão sérias dificuldades para substituí-los em tempo hábil e com o mesmo nível e características que possuem.
 - Perder essa categoria de talentos significa perder uma parte considerável de seu capital humano.
+
+![[Recrutamento e seleção de pessoas.png]]
 # **2. Recrutamento de Pessoas**
 
 -  “É um conjunto de técnicas que a empresa utiliza para atrair uma quantidade suficiente de candidatos qualificados para que a seleção (procedimento que vem após o recrutamento) seja bem-sucedida.”
