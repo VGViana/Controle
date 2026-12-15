@@ -157,13 +157,14 @@ AS 6 DIMENSÕES DE HOFSTEDE EM UMA FRASE
 
 ## **11. Tipos de Ritos**
 
+- **<span style="color:#83a598">Integração</span>**.
 - Passagem;
 - Degradação;
-- Reforços;
 - Renovação;
 - Redução de Conflitos;
-- **<span style="color:#83a598">Integração</span>**.
+- Reforços;
 
+![[Comportamento organizacional. Cultura e Clima e Organizacional.png]]
 ### 11.2. Ritos, Rituais e Cerimônias
 
 **Ritos, Rituais e Cerimônias:** São atividades "planejadas" pela organização, as quais são executadas através de interações sociais. Eles expressam a cultura organizacional, tornando-a coesa. Alguns autores dividem esses conceitos da seguinte forma:
