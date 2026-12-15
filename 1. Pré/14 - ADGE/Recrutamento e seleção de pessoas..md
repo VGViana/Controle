@@ -19,7 +19,14 @@ Visão de Chiavenato:
     - Sistema de informações Gerenciais
     - Subsistema: controle
 
-- Também pode ser considerado como 5 subsistemas: de provisão, aplicação, manutenção, desenvolvimento e monitoramento. As atividades de recompensar estão incluídas no subsistema de manutenção.
+- Também pode ser considerado como 5 subsistemas:  
+	- **Provisão**: Esse sistema possui a incumbência de verificar quem irá adentrar na organização. Nesse sentido, são atividades relevantes para esse processo: seleção e recrutamento de funcionários, divulgação desses recrutamentos, entre outros. Portanto, refere-se à **identificação das necessidades de pessoal da organização** e à busca de candidatos qualificados para preencher as respectivas vagas.
+	- **Aplicação:** Possui como prioridade a **orientação e a integração** dos novos funcionários selecionados na etapa anterior.
+	- **Manutenção**: Esse processo tem por objetivo promover o bem-estar do funcionário contratado, proporcionando a sua qualidade de vida na organização. Refere-se a **políticas de salário, qualidade de vida, além da manutenção de um ambiente de trabalho saudável e seguro.**
+	- **Desenvolvimento**: Essa classificação engloba a formação e o treinamento dos funcionários. Visa, portanto, aprimorar as capacidades dos funcionárias para exercerem sua atribuições.
+	- **Monitoramento**: Por fim, o monitoramento tem por objetivo **controlar e avaliar a atuação dos funcionários**, corrigindo desvios e determinando alterações em suas condutas, quando necessário.
+	
+>[!important] As atividades de recompensar estão incluídas no subsistema de manutenção.
 
 Segundo Chiavenato (2020), **o planejamento de pessoal é o processo de decisão a respeito dos recursos humanos necessários para atingir os objetivos organizacionais em determinado período de tempo**. Nesse contexto, **existem vários modelos de planejamento de pessoal, sendo que alguns deles estão dispostos abaixo**:
 
