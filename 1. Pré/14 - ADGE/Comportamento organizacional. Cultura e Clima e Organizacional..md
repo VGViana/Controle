@@ -329,3 +329,10 @@ Outros Conceitos:
 - Mais difícil de ser mudado;
 - Mudanças ocorrem no curto e no médio prazo;
 - Classificada em favorável ou não favorável
+
+# Qualidade de Vida no Trabalho (QVT)
+
+- **Walton** => **8** Fatores que afetam a QVT 
+- **Hackman e Oldham** =>  **3** Estados críticos e **5** Dimensões Básicas do Cargo 
+- **Westley** => **4** Indicadores Fundamentais ( Econômico, Político, Sociólogo e Psicólogo) 
+- **Emery e Trist** => Teoria dos Sistemas **Sociotécnicos**
