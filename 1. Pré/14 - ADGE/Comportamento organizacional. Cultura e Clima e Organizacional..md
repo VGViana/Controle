@@ -332,7 +332,41 @@ Outros Conceitos:
 
 # Qualidade de Vida no Trabalho (QVT)
 
-- **Walton** => **8** Fatores que afetam a QVT 
-- **Hackman e Oldham** =>  **3** Estados críticos e **5** Dimensões Básicas do Cargo 
-- **Westley** => **4** Indicadores Fundamentais ( Econômico, Político, Sociólogo e Psicólogo) 
-- **Emery e Trist** => Teoria dos Sistemas **Sociotécnicos**
+- **Walton:** 8 fatores que afetam a QVT:
+
+	1. Compensação justa e adequada;
+	    
+	2. Condições de trabalho;
+	    
+	3. Uso e desenvolvimento das capacidades;
+	    
+	4. Oportunidades de crescimento e segurança;
+	    
+	5. Integração social;
+	    
+	6. Constitucionalismo;
+	    
+	7. Trabalho e espaço total de vida;
+	    
+	8. Relevância social do trabalho.
+    
+
+- **Hackman e Oldham:** 5 dimensões básicas do cargo → variedade, identidade, significância, autonomia e feedback.
+
+	- **3 estados psicológicos críticos:** significado experimentado, responsabilidade experimentada e conhecimento dos resultados.
+    
+
+- **Westley:** 4 indicadores de QVT:
+
+	- Econômico → injustiça;
+	    
+	- Político → insegurança;
+	    
+	- Sociológico → alienação;
+	    
+	- Psicológico → anomia.
+    
+
+- **Emery e Trist:** abordagem sociotécnica → integração entre sistema social (pessoas) e técnico (tecnologia/processos).
+
+**Pegadinha FCC:** Walton = 8 fatores | Hackman e Oldham = 5 dimensões + 3 estados | Westley = 4 indicadores | Emery e Trist = sociotécnica.
