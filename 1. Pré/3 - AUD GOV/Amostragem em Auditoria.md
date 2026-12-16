@@ -50,7 +50,7 @@
 - ⚠️ O auditor deve determinar o tamanho da amostra suficiente para reduzir o risco de amostragem a um mínimo aceitável, podendo ser determinado mediante aplicação de fórmula com base em estatística ou por meio do exercício do julgamento profissional **_<span style="color:#fe8019">(amostragem não estatística)</span>_**.  
 	⬇️ **risco de amostragem que o auditor está disposto a aceitar** ⬆️ **tamanho da amostra**
 - O emprego da **<span style="color:#83a598">AMOSTRAGEM ESTATÍSTICA</span>** **<span style="color:#83a598">é recomendável</span>** quando os itens da população apresentam características **<span style="color:#83a598"><u>==HOMOGÊNEAS==</u></span>.**
-- A amostragem **<span style="color:#83a598">estatística</span>** **<u>LIMITA</u> a extensão de testes realizados** _(os testes são realizados **apenas na amostra**)_ e **<u>EXPANDE</u> os resultados obtidos** _(__os resultados podem ser **projetados para a população**)_.
+- A amostragem **<span style="color:#83a598">estatística</span>** **<u>LIMITA</u> a extensão de testes realizados** _(os testes são realizados **apenas na amostra**)_ e **<u>EXPANDE</u> os resultados obtidos** _(os resultados podem ser **projetados para a população**)_.
 
 ## **1.2 RISCO DE AMOSTRAGEM**
 
