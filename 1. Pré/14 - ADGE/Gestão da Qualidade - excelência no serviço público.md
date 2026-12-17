@@ -53,6 +53,9 @@ Etapas do Processo de Melhoria da Qualidade:
 9. **Garantia da Qualidade:** Estabelece padrões e métodos para assegurar que o serviço final esteja sempre dentro do esperado.
 10. **Gestão Proativa:** Antecipa-se aos problemas e necessidades do cidadão, agindo de forma preventiva em vez de apenas "apagar incêndios".
 
+![[screenshot_2026-11-29_14-38-15.png]]
+
+![[screenshot_2026-11-29_17-03-21.png]]
 ## **FUNDAÇÃO NACIONAL DA QUALIDADE (FNQ) - MODELO DE EXCELÊNCIA E GESTÃO (MEG)**
 
 **FNQ**: metodologia de **avaliação, autoavaliação e reconhecimento** das boas práticas de gestão.
@@ -69,9 +72,6 @@ Etapas do Processo de Melhoria da Qualidade:
     - Princípios do aprendizado e da melhoria contínua da gestão;
     - Modelos Sistêmico de aprendizado e melhoria contínua.
 	
-![[screenshot_2026-11-29_14-38-15.png]]
-
-![[screenshot_2026-11-29_17-03-21.png]]
 
 - **Benefícios do MEG**:
     - Promove o aprendizado organizacional.
