@@ -96,6 +96,18 @@ Etapas do Processo de Melhoria da Qualidade:
         - busca de maior eficácia e eficiência dos processos de forma a agregar valor; 
     - **<span style="color:#83a598">G</span>**ERAÇÃO DE VALOR
 
+## Modelo dos 5 GAPS
+
+O Modelo dos 5 Gaps (Lacunas): 5 falhas principais que geram insatisfação:
+
+- Gap de **<span style="color:#fb4934">Conhecimento</span>**: Diferença entre o que o cliente espera e o que a gerência acha que ele espera. 
+- Gap de **<span style="color:#fb4934">Padrões</span>**: Diferença entre a percepção da gerência e as especificações/padrões de qualidade definidos para o serviço. 
+- Gap de **<span style="color:#fb4934">Entrega</span>**: Diferença entre os padrões definidos e o serviço que é efetivamente prestado pelo funcionário. 
+- Gap de **<span style="color:#fb4934">Comunicação</span>**: Diferença entre o serviço entregue e o que foi prometido ao cliente na propaganda/marketing. 
+- Gap do **<span style="color:#fb4934">Serviço</span>** (Global): A diferença final entre o serviço que o cliente esperava receber e o serviço que ele percebeu ter recebido (consequência dos 4 gaps anteriores).
+
+![[Gestão da Qualidade - excelência no serviço público.png]]
+
 # **DECRETO Nº 9.094/2017** (Simplificação e racionalização dos serviços públicos)
 
 **💥 <span style="color:#fb4934">Dispensa do reconhecimento de firma e da autenticação</span>**
@@ -204,3 +216,4 @@ O decreto procura reduzir exigências repetitivas e evitar que problemas interno
     
 
 💀️ ==Pegadinha==: a gratuidade não significa que todos os serviços e documentos públicos são gratuitos. A regra alcança os atos definidos na legislação pertinente.
+
